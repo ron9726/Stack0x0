@@ -14,6 +14,7 @@
 - [06. Envoy xDS 第一轮总览：LDS、RDS、CDS、EDS 如何串起来](./06-xds-resource-map.md)
 - [07. Envoy xDS 更新模型入门：ADS、SotW、Delta 到底是什么](./07-ads-sotw-delta-basics.md)
 - [08. Envoy 运行时怎么看动态配置：config_dump 与 xDS 资源观察](./08-config-dump-and-xds-runtime-view.md)
+- [09. Envoy 当前学习范围内各类资源的完整配置例子](./09-resource-config-examples.md)
 
 ## 推荐阅读顺序
 
@@ -25,10 +26,11 @@
 6. [06. Envoy xDS 第一轮总览：LDS、RDS、CDS、EDS 如何串起来](./06-xds-resource-map.md)
 7. [07. Envoy xDS 更新模型入门：ADS、SotW、Delta 到底是什么](./07-ads-sotw-delta-basics.md)
 8. [08. Envoy 运行时怎么看动态配置：config_dump 与 xDS 资源观察](./08-config-dump-and-xds-runtime-view.md)
+9. [09. Envoy 当前学习范围内各类资源的完整配置例子](./09-resource-config-examples.md)
 
 ## 第一阶段收口
 
-当前这 8 篇已经覆盖 Envoy 第一阶段的最小闭环，重点包括：
+当前前 8 篇主线内容已经覆盖 Envoy 第一阶段的最小闭环，第 09 篇则作为真实配置例子补充。重点包括：
 
 - 请求路径主干：`listener -> route -> cluster -> endpoint`
 - xDS 资源主干：`LDS -> listener`、`RDS -> route`、`CDS -> cluster`、`EDS -> endpoint`
